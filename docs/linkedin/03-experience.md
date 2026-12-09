@@ -52,27 +52,25 @@ out. de 2024 - jun. de 2025 · 9 meses
 
 🗂️ Projeto: App FGC 2.0 | Cliente: Fundo Garantidor de Créditos (FGC) | Setor: Financeiro
 
-Atuei no desenvolvimento ponta a ponta (concepção ao lançamento) do aplicativo oficial do FGC v2.0, cobrindo todo o ciclo de vida do software (SDLC) e integrando serviços financeiros de alta relevância nacional
+Atuei de ponta a ponta (da concepção ao lançamento em produção) como Mobile Software Engineer (Flutter/Dart) no aplicativo oficial do FGC v2.0, estruturando serviços financeiros críticos de relevância nacional em todo o ciclo de vida de software (SDLC) para uma base estimada de 2 milhões de usuários.
 
-🏗️ Arquitetura & Engenharia de Software:
+🏗️ Arquitetura & Ecossistema Cloud (AWS / Firebase):
 
-► Implementação da arquitetura mobile em Flutter utilizando Clean Architecture, com adoção de interfaces objetivas e separação de responsabilidades em camadas
+▶ Arquitetura Escalável & Manutenibilidade: Garanti alta testabilidade e evolução segura da base de código ao implementar Clean Architecture em Flutter/Dart com interfaces objetivas e separação estrita de responsabilidades em camadas aliada a TDD e cobertura de 70% em testes.
 
-► Amazon Cognito: Autenticação, autorização e gerenciamento de usuários de forma segura
+▶ Autenticação & Segurança de Acesso (AWS): Protegi jornadas financeiras sensíveis ao integrar o Amazon Cognito para autenticação, autorização e gerenciamento seguro de usuários.
 
-► Amazon Pinpoint: Enviar notificações push de forma confiável
+▶ Mensageria Crítica em Escala (AWS): Assegurei a entrega confiável de notificações push e alertas aos usuários por meio da implementação e integração com o Amazon Pinpoint.
 
-► Firebase App Distribution: Centralizar e agilizar a distribuição de versões de testes
+▶ Agilidade em Homologação & Entrega: Acelerei o ciclo de validação entre desenvolvimento e QA ao centralizar e automatizar a distribuição de versões de teste via Firebase App Distribution integrado a esteiras de CI/CD via GitHub Actions.
 
-🚀 Principais Entregas & Impacto Técnico:
+🚀 Entregas Financeiras & Experiência do Usuário:
 
-► Integrações Financeiras & PIX/TED: Desenvolvimento e integração dos fluxos de pagamentos via TED e PIX, instituições em liquidação e assinatura digital de termos
+▶ Fluxos de Pagamento (PIX & TED): Viabilizei jornadas completas de solicitação e recebimento ao desenvolver e integrar os fluxos financeiros via PIX e TED, consulta a instituições em liquidação, histórico e acompanhamento de pedidos e assinatura digital de termos.
 
-► Segurança & Experiência (UX): Construção do ecossistema de login/autenticação segura, perfil de usuário e gerenciamento dinâmico de estados (Home logada/deslogada)
+▶ Jornada Dinâmica & Controle de Estado: Elevei a fluidez e a segurança da navegação ao estruturar o ecossistema de autenticação, gestão de perfil e transição dinâmica de estados entre os fluxos de Home logada e deslogada.
 
-► Qualidade & Entrega: Concepção da solução com arquitetura limpa e foco em estabilidade operacional
-
-► Funcionalidades Core: Login, home logada e deslogada, meu perfil, histórico de pedidos, instituições em liquidação, meus pedidos, assinatura de termo e tipos de pagamentos via TED e PIX
+▶ Estabilidade Operacional em Produção: Sustentei a confiabilidade da aplicação por meio de arquitetura limpa e rigor técnico desde a concepção.
 
 ---
 
