@@ -80,39 +80,25 @@ mar. de 2022 - out. de 2024 · 2 anos 8 meses
 
 🗂️ Projeto: HUB do Lojista | Cliente: Ancar Ivanhoe | Setor: B2B / Varejo & Shoppings
 
-Atuei desde o início do projeto, colaborando diretamente na definição da arquitetura e garantindo a escalabilidade conforme o crescimento do produto.
+Atuei desde a concepção por quase 3 anos como Mobile Software Engineer (Flutter/Dart) no HUB do Lojista (Ancar Ivanhoe), liderando a evolução arquitetural e os lançamentos das versões 1.0 e 2.0 do app B2B para uma base estimada de 20 mil usuários.
 
 🏗️ Arquitetura & Engenharia de Software:
 
-► Colaboração direta no desenho da arquitetura Flutter
+▶ Clean Architecture & MobX: Viabilizei o crescimento sustentável do produto sem perda de performance ao estruturar a base em Flutter/Dart com Clean Architecture e gerenciamento de estado reativo via MobX, garantindo desacoplamento e testabilidade.
 
-► Engenharia de Requisitos: Alinhamento técnico direto com partes interessadas (stakeholders) para evolução e melhoria contínua do app
+▶ Engenharia Orientada a Produto: Reduzi o atrito entre negócio e código ao alinhar requisitos diretamente com stakeholders, propondo melhorias e conduzindo redesigns adaptativos guiados pelo uso real dos lojistas.
 
-► Evolução Orientada a Feedback (Product-Driven): Liderança na implementação de redesigns adaptativos baseados no uso real dos lojistas e na validação contínua de novas features
+☁️ Ecossistema Firebase & Operação em Produção:
 
-► Firebase App Distribution: Centralizar e agilizar a distribuição de versões de testes
+▶ Controle Remoto & Releases: Eliminei bloqueios de atualização e agilizei testes em produção com Firebase Remote Config para feature toggles, ajustes dinâmicos de UI e force update de versões mínimas.
 
-► Firebase Analytics: Medir o uso e o comportamento dos usuários no app
+▶ Dados em Tempo Real & Engajamento: Garanti sincronização fluida de mídias e comunicação confiável com os lojistas via Cloud Firestore, Firebase Storage e Firebase Cloud Messaging (push notifications).
 
-► Firebase Crashlytics: Ajudar a rastrear, priorizar e corrigir problemas de estabilidade em produção
+▶ Observabilidade & QA: Elevei a estabilidade em produção e acelerei a homologação de builds integrando Firebase Crashlytics, Analytics e App Distribution.
 
-► Firebase Cloud Firestore: Armazenar, sincronizar e consultar alguns dados do app
+🚀 Entregas Estratégicas & Funcionalidades Core:
 
-► Firebase Storage: Armazenar imagens e vídeos exibidos no app
-
-► Firebase Remote Config: Permitir alterar o comportamento e a aparência e forçar a atualização para as versões mínimas do app
-
-► Firebase Cloud Messaging: Enviar notificações push de forma confiável
-
-🚀 Principais Entregas & Funcionalidades:
-
-► Atuação técnica nos lançamentos das versões 1.0 e 2.0.
-
-► Condução e adaptação nos diversos redesigns baseados em feedbacks dos lojistas
-
-► Sugestões de novas features e melhorias, contribuindo com ideias que foram acolhidas pelo cliente
-
-► Funcionalidades Core: Login, recuperar senha, seleção de shoppings, seleção de lojas, home dinâmica (banners para divulgação, features toggle, stories), meu perfil, eventos dos shoppings, divulgar promoções, crachá digital, relatórios e insights das lojas
+▶ Lançamentos v1.0 e v2.0: Entreguei a jornada completa do lojista — seleção multi-shopping/loja, home dinâmica (banners para divulgação, features toggle, stories), meu perfil, crachá digital, eventos, divulgação de promoções e relatórios de insights.
 
 ---
 
