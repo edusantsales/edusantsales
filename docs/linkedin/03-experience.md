@@ -198,18 +198,18 @@ Goiânia, GO, Brasil · No local
 
 🗂️ Projeto: Sistema de Cadastro de Barragens | Cliente: SEMAD | Setor: Governamental / Meio Ambiente
 
-Atuei como Full Stack Software Engineer no desenvolvimento end-to-end do Sistema de Cadastro de Barragens para a Secretaria do Meio Ambiente do Estado de Goiás, cobrindo todo o ciclo de vida do software (SDLC) em arquitetura corporativa Java
+Atuei de ponta a ponta como Full Stack Software Engineer no Sistema de Cadastro de Barragens para a Secretaria do Meio Ambiente do Estado de Goiás (SEMAD), cobrindo todo o ciclo de vida do software (SDLC) em arquitetura corporativa Java para centralizar o registro e a fiscalização de barragens no estado.
 
 ⚙️ Back-End Java & Engenharia de Dados:
 
-► Desenvolvimento de Regras de Negócio: Construção e manutenção de componentes do ecossistema Java corporativo com Spring MVC e JSF/PrimeFaces para gestão e cadastro ambiental
+▶ Governança Regulatória & Regras de Negócio: Estruturei o controle cadastral e a conformidade ambiental de barragens estaduais ao desenvolver e evoluir componentes corporativos em Java com Spring MVC e JSF/PrimeFaces, abrangendo 56.135 solicitações de cadastro concluídas
 
-► Persistência & Banco de Dados: Modelagem, consultas e manipulação de dados em PostgreSQL utilizando JPA/Hibernate
+▶ Modelagem & Rastreabilidade de Dados: Garanti integridade referencial e consultas ágeis para apoio à fiscalização técnica ao modelar estruturas relacionais e operações de persistência em PostgreSQL utilizando JPA e Hibernate
 
 💻 Front-End & Interfaces Web:
 
-► Construção de Interfaces: Criação de telas e formulários dinâmicos integrados ao back-end utilizando HTML5, CSS3, JavaScript e componentes PrimeFaces
+▶ Formulários Técnicos & Usabilidade: Reduzi inconsistências no preenchimento de dados regulatórios ao criar telas e formulários dinâmicos integrados ao back-end utilizando HTML5, CSS3, JavaScript e componentes PrimeFaces
 
 🛠️ Infraestrutura, Servidores & Build:
 
-► Deploy & Gestão de Projetos: Configuração e implantação de aplicações em servidores Apache Tomcat, além de gerenciamento de dependências e automação de builds via Maven
+▶ Implantação & Automação de Build: Padronizei o empacotamento e a estabilidade das entregas em produção ao configurar aplicações em servidores Apache Tomcat e automatizar o gerenciamento de dependências e builds via Maven
