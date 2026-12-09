@@ -10,24 +10,35 @@ Anápolis, Goiás, Brasil · Remoto
 
 🗂️ Projeto: Certisign Super App | Cliente: Certisign | Setor: Certificação Digital & Segurança
 
-Atuei como Senior Mobile Software Engineer Flutter liderando decisões técnicas no desenvolvimento do Certisign Super App, solução para emissão, gestão, verificação e uso de certificados digitais. Atuação ponta a ponta em todo o ciclo de vida de desenvolvimento de software (SDLC)
+Liderei decisões técnicas de arquitetura e desenvolvimento como Senior Mobile Software Engineer (Flutter/Dart) no Certisign Super App, plataforma para emissão, gestão, verificação e uso de certificados digitais, atuando de ponta a ponta em todo o ciclo de vida de software (SDLC) para uma base estimada de 50 mil usuários.
 
 🤖 Engenharia AI-First & Aceleração de Desenvolvimento:
-► Adoção de Specification-Driven Development (SDD) para guiar, otimizar e acelerar o desenvolvimento
-► Criação de Agentes de IA, Skills customizadas e arquivos de instruções para definir o contexto de IA e automatizar fluxos
-► Criação do Harness do projeto, com foco em automação nas fases de requisitos, design/projeto, implementação e testes
 
-🏗️ Arquitetura & Engenharia de Software:
-► Concepção e implementação da arquitetura de super app mobile em Flutter utilizando Monorepo Modular baseado em Plugins, com separação de responsabilidades em camadas/plugins
+▶ Aceleração de Entregas com SDD: Reduzi o retrabalho entre especificação e implementação por meio da adoção de Specification-Driven Development (SDD), elevando a previsibilidade das entregas.
 
-🚀 Entregas Técnicas & Recursos de Alta Complexidade:
-► Segurança Avançada: Verificação de integridade (anti-jailbreak/root), storage criptografado e builds ofuscados contra engenharia reversa
-► Autenticação & Biometria: Sistema de re-autenticação transparente (interceptor HTTP 401/403), verificação via OTP, geração de TOTP, autenticação biométrica nativa e com Liveness Detection (FaceTec SDK)
-► Funcionalidades Core: Emissão e migração de certificados, carteira de certificados com cards animados, detalhes, revogação e exclusão do certificado, autorização de uso do certificado via push notification, dispositivos conectados e histórico de uso
+▶ Automação de Fluxos com IA: Padronizei entregas e aumentei a velocidade do time ao criar Agentes de IA, Skills customizadas e arquivos de instruções estruturadas para gestão de contexto e automação de rotinas de desenvolvimento.
+
+▶ Engenharia de Harness: Automatizei etapas críticas de requisitos, design técnico, implementação e testes por meio da criação do Harness do projeto, encurtando o ciclo entre concepção e validação de novas funcionalidades.
+
+🏗️ Arquitetura, Escala & Entrega Contínua:
+
+▶ Arquitetura de Super App: Viabilizei a evolução paralela e desacoplada de múltiplos módulos por meio da concepção e implementação de um Monorepo Modular baseado em Plugins em Flutter/Dart aliado a princípios de Clean Architecture, reduzindo conflitos de integração e facilitando a manutenção da base de código.
+
+▶ Esteiras de Build & Qualidade (CI/CD): Garanti entregas seguras e recorrentes por meio de pipelines automatizados de validação, testes e geração de builds.
+
+🚀 Entregas Técnicas & Segurança Crítica:
+
+▶ Blindagem & Segurança Avançada: Protegi dados sensíveis e operações criptográficas contra adulteração e engenharia reversa por meio de verificação de integridade (anti-jailbreak/root), storage criptografado e builds ofuscados.
+
+▶ Autenticação & Biometria de Alta Confiança: Eliminei quedas abruptas de sessão e elevei a segurança de acesso ao implementar re-autenticação transparente (interceptor HTTP 401/403), verificação via OTP, geração de TOTP, biometria nativa e Liveness Detection (FaceTec SDK).
+
+▶ Ciclo de Vida de Certificados Digitais: Entreguei a jornada completa de gestão na palma da mão — emissão, migração, carteira interativa, revogação, exclusão, histórico, dispositivos conectados e autorização via push notification — simplificando fluxos de alta criticidade para o usuário final.
 
 🎯 Qualidade & Impacto em Produção:
-► Superação de Metas de Testes: Cobertura de testes unitários e de widget elevada para 90% (superando meta inicial de 70–80%), garantindo estabilidade na evolução do código
-► Sustentação & Observabilidade: Monitoramento de exceções via Firebase Crashlytics, reduzindo o tempo de resolução de falhas em produção
+
+▶ Superação de Metas de Testes: Elevei a cobertura de testes unitários e de widget para 90% (superando a meta inicial de 70–80%), garantindo alta estabilidade e evolução segura do código.
+
+▶ Observabilidade & Sustentação: Reduzi o tempo de diagnóstico e resolução de incidentes em produção por meio de monitoramento contínuo via Firebase Crashlytics.
 
 ---
 
