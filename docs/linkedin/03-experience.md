@@ -12,33 +12,31 @@ Anápolis, Goiás, Brasil · Remoto
 
 Liderei decisões técnicas de arquitetura e desenvolvimento como Senior Mobile Software Engineer (Flutter/Dart) no Certisign Super App, plataforma para emissão, gestão, verificação e uso de certificados digitais, atuando de ponta a ponta em todo o ciclo de vida de software (SDLC) para uma base estimada de 50 mil usuários.
 
-🤖 Engenharia AI-First & Aceleração de Desenvolvimento:
+🤖 Engenharia AI-First & Aceleração:
 
-▶ Aceleração de Entregas com SDD: Reduzi o retrabalho entre especificação e implementação por meio da adoção de Specification-Driven Development (SDD), elevando a previsibilidade das entregas.
+▶ SDD: Reduzi retrabalho entre especificação e código adotando Specification-Driven Development (SDD), aumentando a previsibilidade das entregas.
 
-▶ Automação de Fluxos com IA: Padronizei entregas e aumentei a velocidade do time ao criar Agentes de IA, Skills customizadas e arquivos de instruções estruturadas para gestão de contexto e automação de rotinas de desenvolvimento.
+▶ Agentes & Harness: Automatizei etapas de requisitos, design, código e testes criando Agentes de IA, Skills customizadas e o Harness do projeto, acelerando o ciclo de entrega.
 
-▶ Engenharia de Harness: Automatizei etapas críticas de requisitos, design técnico, implementação e testes por meio da criação do Harness do projeto, encurtando o ciclo entre concepção e validação de novas funcionalidades.
+🏗️ Arquitetura & Entrega Contínua:
 
-🏗️ Arquitetura, Escala & Entrega Contínua:
+▶ Monorepo & Clean Architecture: Viabilizei evolução paralela de módulos com Monorepo Modular baseado em Plugins em Flutter/Dart e Clean Architecture, reduzindo conflitos de integração e facilitando a manutenção da base de código.
 
-▶ Arquitetura de Super App: Viabilizei a evolução paralela e desacoplada de múltiplos módulos por meio da concepção e implementação de um Monorepo Modular baseado em Plugins em Flutter/Dart aliado a princípios de Clean Architecture, reduzindo conflitos de integração e facilitando a manutenção da base de código.
+▶ CI/CD: Garanti releases seguras e recorrentes com pipelines automatizados de validação, testes e builds.
 
-▶ Esteiras de Build & Qualidade (CI/CD): Garanti entregas seguras e recorrentes por meio de pipelines automatizados de validação, testes e geração de builds.
+🚀 Segurança & Entregas Críticas:
 
-🚀 Entregas Técnicas & Segurança Crítica:
+▶ Blindagem Mobile: Protegi dados sensíveis e chaves contra engenharia reversa via anti-jailbreak/root, storage criptografado e builds ofuscados.
 
-▶ Blindagem & Segurança Avançada: Protegi dados sensíveis e operações criptográficas contra adulteração e engenharia reversa por meio de verificação de integridade (anti-jailbreak/root), storage criptografado e builds ofuscados.
+▶ Autenticação & Biometria: Eliminei quedas abruptas de sessão e reforcei o acesso com re-autenticação transparente (interceptor HTTP 401/403), OTP, TOTP, biometria nativa e Liveness Detection (FaceTec SDK).
 
-▶ Autenticação & Biometria de Alta Confiança: Eliminei quedas abruptas de sessão e elevei a segurança de acesso ao implementar re-autenticação transparente (interceptor HTTP 401/403), verificação via OTP, geração de TOTP, biometria nativa e Liveness Detection (FaceTec SDK).
+▶ Ciclo de Vida de Certificados: Entreguei emissão, migração, carteira interativa, revogação, exclusão, histórico e autorização via push notification.
 
-▶ Ciclo de Vida de Certificados Digitais: Entreguei a jornada completa de gestão na palma da mão — emissão, migração, carteira interativa, revogação, exclusão, histórico, dispositivos conectados e autorização via push notification — simplificando fluxos de alta criticidade para o usuário final.
+🎯 Qualidade & Produção:
 
-🎯 Qualidade & Impacto em Produção:
+▶ Cobertura de Testes: Elevei testes unitários e de widget para 90% (superando a meta de 70–80%), garantindo estabilidade na evolução do código.
 
-▶ Superação de Metas de Testes: Elevei a cobertura de testes unitários e de widget para 90% (superando a meta inicial de 70–80%), garantindo alta estabilidade e evolução segura do código.
-
-▶ Observabilidade & Sustentação: Reduzi o tempo de diagnóstico e resolução de incidentes em produção por meio de monitoramento contínuo via Firebase Crashlytics.
+▶ Observabilidade: Reduzi o tempo de resolução de falhas em produção com monitoramento contínuo via Firebase Crashlytics.
 
 ---
 
