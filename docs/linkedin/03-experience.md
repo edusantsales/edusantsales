@@ -108,41 +108,27 @@ out. de 2021 - fev. de 2022 · 5 meses
 
 🗂️ Projeto: Rebuild App Cliente (White-Label) | Cliente: Ancar Ivanhoe | Setor: B2C / Shoppings
 
-Atuei na reconstrução técnica e lançamento da versão 2.0 do aplicativo B2C (MVP Shopping Nova América) e posterior rollout em modelo White-Label para o Botafogo Praia Shopping e demais portfólio de shoppings do grupo
+Atuei na reconstrução técnica (v2.0) do app B2C da Ancar Ivanhoe em Flutter/Dart, liderando o lançamento do MVP no Shopping Nova América e o rollout White-Label para o Botafogo Praia Shopping (com uma base estimada de 150 mil usuários) e demais shoppings do grupo, totalizando uma base estimada de 1,5 milhões de usuários.
 
 🏗️ Arquitetura & Engenharia de Software:
 
-► Arquitetura White-Label: Desenvolvimento de uma base de código unificada com suporte a temas e identidades visuais personalizadas dinamicamente por shopping
+▶ Arquitetura White-Label: Eliminei duplicação de código e acelerei o rollout de novos shoppings ao construir uma base unificada em Flutter/Dart com suporte a temas e identidades visuais personalizadas
 
-► Solução Customizada de Estado: Concepção e desenvolvimento de uma solução própria e leve para gerenciamento de estado da aplicação
+▶ Gerenciamento de Estado Customizado: Garanti previsibilidade de fluxo e baixo overhead de performance ao conceber uma solução própria e leve para gerenciamento de estado da aplicação
 
-► Firebase App Distribution: Centralizar e agilizar a distribuição de versões de testes
+☁️ Ecossistema Firebase & Autenticação:
 
-► Firebase Authentication: Autenticação segura de usuários via email e senha ou logins sociais (Apple e Google)
+▶ Acesso Seguro & Social Login: Reduzi a fricção no onboarding de usuários ao implementar autenticação via e-mail/senha e logins sociais (Apple e Google) integrados ao Firebase Authentication
 
-► Firebase Analytics: Medir o uso e o comportamento dos usuários no app
+▶ Dados em Tempo Real & Engajamento: Assegurei sincronização fluida de catálogos, mídias e notificações push via Cloud Firestore, Firebase Storage e Firebase Cloud Messaging
 
-► Firebase Crashlytics: Ajudar a rastrear, priorizar e corrigir problemas de estabilidade em produção
+▶ Governança & Observabilidade: Garanti estabilidade em produção e agilizei homologações com Firebase Remote Config (force update), Crashlytics, Analytics e App Distribution
 
-► Firebase Cloud Firestore: Armazenar, sincronizar e consultar alguns dados do app
+🚀 Entregas Estratégicas & Negócio B2C:
 
-► Firebase Storage: Armazenar imagens e vídeos exibidos no app
+▶ Lançamento Crítico no Natal de 2021: Sustentei picos de tráfego sazonal do varejo ao entregar o MVP em produção dentro da janela estratégica de alta demanda de fim de ano
 
-► Firebase Remote Config: Forçar a atualização para as versões mínimas do app
-
-► Firebase Cloud Messaging: Enviar notificações push de forma confiável
-
-🚀 Principais Entregas & Funcionalidades:
-
-► Lançamento Crítico de MVP: Entrega do MVP no pico de alta demanda (Natal de 2021)
-
-► Rollout estratégico para o Botafogo Praia Shopping e os demais shoppings do grupo
-
-► Adaptação de layouts personalizados conforme a identidade visual de cada shopping
-
-► Melhoria contínua da arquitetura do projeto
-
-► Funcionalidades Core: Login, cadastro de usuário, recuperar senha, home, eventos, ofertas, resgate de cupons, lista de lojas, informações das lojas, fale conosco, pesquisa inteligente e vitrine de produtos
+▶ Jornada de Engajamento & Varejo: Entreguei recursos orientados à conversão e fluxo em loja — vitrine de produtos, resgate de cupons, pesquisa inteligente, guia de lojas e agenda de eventos
 
 ---
 
