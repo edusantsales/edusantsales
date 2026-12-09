@@ -1,1 +1,36 @@
+# ===========================================================================
+# Sistema Operacional, Ferramentas e IDEs
+# ===========================================================================
 .DS_Store
+*.swp
+.history
+migrate_working_dir/
+
+# IntelliJ / Android Studio
+*.iml
+*.ipr
+*.iws
+.idea/
+
+# VS Code
+# A pasta .vscode geralmente é recomendada NÃO ser ignorada para compartilhar 
+# integrações e tasks com a equipe. Descomente a linha abaixo caso queira ignorar:
+#.vscode/
+
+# ===========================================================================
+# Ambiente e Secrets
+# ===========================================================================
+.env
+.env.*
+build_vars.sh
+*.secret
+.firebase/
+
+# ===========================================================================
+# Outros e Logs
+# ===========================================================================
+*.class
+*.log
+*.pyc
+.atom/
+.svn/
