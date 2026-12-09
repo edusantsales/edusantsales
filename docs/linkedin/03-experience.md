@@ -142,21 +142,21 @@ Goiânia, Goiás, Brasil · Híbrido
 
 🗂️ Projeto: PlanteGO | Cliente: SEMAD (Secretaria de Meio Ambiente) | Setor: Governamental / Meio Ambiente
 
-Atuei como Full Stack Software Engineer no desenvolvimento end-to-end (versão 1.0) do aplicativo PlanteGO, cobrindo todo o ciclo de vida do software (SDLC), desde a construção de APIs no back-end até a definição de arquitetura no front-end mobile
+Liderei o desenvolvimento ponta a ponta (versão 1.0) do aplicativo PlanteGO como Full Stack Software Engineer, atuando em todo o ciclo de vida do software (SDLC) — desde a definição da arquitetura mobile em Flutter/Dart até a construção das APIs no back-end em Java e Spring Boot.
 
 🏗️ Arquitetura Front-End Mobile & UI/UX:
 
-► Liderança Técnica Mobile: Responsável técnico pela definição da arquitetura do aplicativo em Flutter/Dart, seleção de bibliotecas e padronização visual
+▶ Arquitetura & Padronização Visual: Garanti consistência de interface e manutenibilidade da base de código ao estruturar a arquitetura mobile em Flutter/Dart, selecionar bibliotecas estratégicas e implementar padrões de código e escalabilidade visual
 
-► Padrões & Qualidade: Implementação de boas práticas de desenvolvimento, padronização de código e escolha de soluções para escalabilidade visual
+▶ Entrega da Versão 1.0: Viabilizei o lançamento oficial da solução em produção ao construir os fluxos principais do aplicativo usando geolocalização, mapas opensource, registro fotográfico do plantio e consulta dos dados do plantio
 
 ⚙️ Back-End & Integrações:
 
-► Desenvolvimento de APIs: Criação e manutenção de APIs RESTful utilizando Java e Spring Boot, garantindo integração robusta, segura e performática com o aplicativo
+▶ APIs RESTful (Java & Spring Boot): Assegurei comunicação segura e performática entre o aplicativo e os serviços do órgão ao projetar, desenvolver e manter APIs RESTful utilizando Java e Spring Boot integradas a banco de dados PostgreSQL e autenticação via Spring Security
 
-🎯 Engenharia de Requisitos & Interface com Cliente:
+🎯 Engenharia de Requisitos & Produto:
 
-► Análise de Requisitos & Stakeholders: Levantamento de requisitos e comunicação direta com partes interessadas do órgão governamental para planejamento e entrega de novas funcionalidades
+▶ Alinhamento com Stakeholders: Evitei retrabalho e garanti aderência às regras de negócio do setor público ao conduzir o levantamento de requisitos e o planejamento de novas funcionalidades diretamente com as partes interessadas da SEMAD
 
 ---
 
