@@ -170,21 +170,21 @@ Goiânia e Região · Híbrido
 
 🗂️ Projeto: Sistema de Licenciamento Ambiental IPÊ | Cliente: SEMAD | Setor: Governamental / Meio Ambiente
 
-Atuei como Full Stack Software Engineer no desenvolvimento end-to-end do Sistema de Licenciamento Ambiental IPÊ para o Estado de Goiás, cobrindo todo o ciclo de vida do software (SDLC) em arquitetura corporativa Java
+Atuei de ponta a ponta como Full Stack Software Engineer no Sistema de Licenciamento Ambiental IPÊ para o Estado de Goiás, cobrindo todo o ciclo de vida do software (SDLC) em arquitetura corporativa Java para digitalização de processos ambientais do estado.
 
 ⚙️ Back-End Java & Engenharia de Dados:
 
-► Arquitetura & Regras de Negócio: Desenvolvimento e manutenção de componentes do ecossistema Java corporativo com Spring MVC e JSF/PrimeFaces para digitalização de processos governamentais
+▶ Digitalização de Processos Governamentais: Viabilizei a tramitação digital e o cumprimento de regras de negócio críticas do licenciamento ambiental ao desenvolver e evoluir componentes corporativos em Java com Spring MVC e JSF/PrimeFaces reduzindo o tempo de análise de processos de 3 anos para cerca de 30 a 70 dias, sendo que 75% dos pedidos são concluídos em menos de 30 dias, e 52% saem em menos de 15 dias.
 
-► Persistência & Banco de Dados: Mapeamento objeto-relacional e manipulação de dados em PostgreSQL utilizando JPA/Hibernate
+▶ Persistência & Integridade de Dados: Assegurei consistência transacional e consultas confiáveis em base relacional PostgreSQL ao implementar o mapeamento objeto-relacional (ORM) e a manipulação estruturada de dados com JPA e Hibernate
 
 💻 Front-End & Interfaces Web:
 
-► Construção de Interfaces: Desenvolvimento de telas dinâmicas e responsivas integradas ao back-end utilizando HTML5, CSS3, JavaScript e componentes PrimeFaces
+▶ Interfaces Dinâmicas & Responsivas: Elevei a fluidez operacional e a experiência de uso do sistema ao construir telas dinâmicas e responsivas integradas ao back-end utilizando HTML5, CSS3, JavaScript e componentes PrimeFaces
 
 🛠️ Infraestrutura, Servidores & Build:
 
-► Deploy & Gestão de Projetos: Configuração de aplicações em servidores Apache Tomcat e gerenciamento de dependências e builds automatizados via Maven
+▶ Automação de Build & Deploy: Reduzi falhas de empacotamento e agilizei a publicação de entregas em produção ao estruturar o gerenciamento de dependências e builds automatizados via Maven e configurar aplicações em servidores Apache Tomcat
 
 ---
 
