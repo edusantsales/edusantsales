@@ -1,0 +1,150 @@
+- generic [active] [ref=f1e1]:
+  - link "Pular para o conteúdo" [ref=f1e2] [cursor=pointer]:
+    - /url: "#cv-content"
+  - banner [ref=f1e3]:
+    - link "edusantsales, início" [ref=f1e4] [cursor=pointer]:
+      - /url: "#cv-content"
+      - generic [ref=f1e5]: edusantsales
+    - generic [ref=f1e7]:
+      - 'button "Tema: Claro. Alterar para Escuro" [ref=f1e8] [cursor=pointer]'
+      - button "Imprimir / Salvar PDF" [ref=f1e16] [cursor=pointer]
+  - main [ref=f1e21]:
+    - article "Currículo de Eduardo Sant'Ana Sales" [ref=f1e22]:
+      - generic [ref=f1e23]:
+        - heading "Eduardo Sant'Ana Sales" [level=1] [ref=f1e24]
+        - paragraph [ref=f1e25]: Senior Software Engineer | Mobile (Flutter e iOS/Swift) | AI-Driven Engineering
+        - generic [ref=f1e26]:
+          - link "(62) 9 8249-1210" [ref=f1e27] [cursor=pointer]:
+            - /url: tel:+5562982491210
+          - generic [aria-hidden] [ref=f1e28]: ·
+          - link "edusantsales@gmail.com" [ref=f1e29] [cursor=pointer]:
+            - /url: mailto:edusantsales@gmail.com
+          - generic [aria-hidden] [ref=f1e30]: ·
+          - generic [ref=f1e31]: Anápolis, Goiás, Brasil
+          - generic [aria-hidden] [ref=f1e32]: ·
+          - link "linkedin.com/in/edusantsales" [ref=f1e33] [cursor=pointer]:
+            - /url: https://www.linkedin.com/in/edusantsales
+      - generic [ref=f1e34]:
+        - heading "Resumo Profissional" [level=2] [ref=f1e35]
+        - paragraph [ref=f1e36]: Engenheiro de Software Mobile Sênior com mais de 6 anos de experiência construindo ecossistemas de alta escala em Flutter (Dart) e iOS nativo (Swift, SwiftUI, UIKit). Atuação focada em eliminar atrasos de lançamento, crash rates elevados e dívida técnica por meio de Clean Architecture, Monorepos Modulares, alta cobertura de testes (90%+) e Engenharia Orientada por IA (SDD, Agentes, Skills, Context/Prompt Engineering e Harness Engineering) aplicada a todo o ciclo de vida de software (SDLC).
+      - generic [ref=f1e37]:
+        - heading "Competências Técnicas" [level=2] [ref=f1e38]
+        - list [ref=f1e39]:
+          - listitem [ref=f1e40]:
+            - strong [ref=f1e41]: "Mobile:"
+            - text: Flutter, Dart, Swift, SwiftUI, UIKit
+          - listitem [ref=f1e42]:
+            - strong [ref=f1e43]: "Arquitetura e Engenharia:"
+            - text: Clean Architecture, Monorepo Modular (Plugins), White-Label Apps, Super Apps, Clean Code, SOLID, TDD, SDD (Specification-Driven Development), CI/CD (GitHub Actions), MobX, Testes Unitários, Testes de Widget e Integração
+          - listitem [ref=f1e44]:
+            - strong [ref=f1e45]: "Engenharia de IA:"
+            - text: Agentes de IA, Skills Customizadas, Context Engineering, Prompt Engineering, Harness Engineering, Integração de LLMs
+          - listitem [ref=f1e46]:
+            - strong [ref=f1e47]: "Cloud e Backend:"
+            - text: Firebase (Auth, Firestore, Crashlytics, Analytics, Remote Config, Cloud Messaging, Storage, App Distribution), Supabase, AWS (Amazon Cognito, Amazon Pinpoint), Java, Spring Boot, Spring MVC, Spring Security, PostgreSQL, JPA/Hibernate
+      - generic [ref=f1e48]:
+        - heading "Experiência Profissional" [level=2] [ref=f1e49]
+        - generic [ref=f1e50]:
+          - article [ref=f1e51]:
+            - generic [ref=f1e52]:
+              - heading "Senior Mobile Software Engineer | Flutter" [level=3] [ref=f1e53]
+              - generic [ref=f1e54]: Jun 2025 - Jun 2026
+            - paragraph [ref=f1e55]: Invillia (AI/R Company) · Remoto · Projeto Certisign Super App (~50 mil usuários)
+            - list [ref=f1e56]:
+              - listitem [ref=f1e57]:
+                - strong [ref=f1e58]: "Engenharia AI-First e SDD:"
+                - text: Reduzi retrabalho entre especificação e código com Specification-Driven Development (SDD) e automatizei requisitos, design, código e testes com Agentes de IA, Skills customizadas e Harness do projeto.
+              - listitem [ref=f1e59]:
+                - strong [ref=f1e60]: "Arquitetura e Entrega Contínua:"
+                - text: Viabilizei evolução paralela de módulos com Monorepo Modular baseado em Plugins (Flutter/Dart) e Clean Architecture, sustentado por pipelines CI/CD automatizados.
+              - listitem [ref=f1e61]:
+                - strong [ref=f1e62]: "Segurança e Entregas Críticas:"
+                - text: Implementei blindagem anti-jailbreak/root, storage criptografado, builds ofuscados, re-autenticação transparente (interceptor HTTP 401/403), OTP/TOTP, biometria nativa, Liveness Detection (FaceTec SDK) e ciclo completo de certificados digitais.
+              - listitem [ref=f1e63]:
+                - strong [ref=f1e64]: "Qualidade e Observabilidade:"
+                - text: Elevei a cobertura de testes unitários e de widget para 90% (acima da meta de 70-80%) e reduzi o tempo de resolução de falhas em produção com Firebase Crashlytics.
+          - article [ref=f1e65]:
+            - generic [ref=f1e66]:
+              - heading "Mobile Software Engineer | Flutter" [level=3] [ref=f1e67]
+              - generic [ref=f1e68]: Out 2024 - Jun 2025
+            - paragraph [ref=f1e69]: Compass UOL (AI/R Company) · Remoto · Projeto App FGC 2.0 (~2 milhões de usuários)
+            - list [ref=f1e70]:
+              - listitem [ref=f1e71]:
+                - strong [ref=f1e72]: "Arquitetura Escalável e TDD:"
+                - text: Estruturei o aplicativo oficial do FGC v2.0 da concepção ao lançamento com Clean Architecture, separação estrita em camadas e TDD com 70% de cobertura de testes.
+              - listitem [ref=f1e73]:
+                - strong [ref=f1e74]: "Cloud, Segurança e CI/CD:"
+                - text: Integrei Amazon Cognito para autenticação segura, Amazon Pinpoint para notificações push em escala e Firebase App Distribution integrado a esteiras GitHub Actions.
+              - listitem [ref=f1e75]:
+                - strong [ref=f1e76]: "Fluxos Financeiros Críticos:"
+                - text: Desenvolvi jornadas de solicitação e recebimento via PIX e TED, consulta a instituições em liquidação, assinatura digital de termos e controle dinâmico de estado (Home logada/deslogada).
+          - article [ref=f1e77]:
+            - generic [ref=f1e78]:
+              - heading "Mobile Software Engineer | Flutter" [level=3] [ref=f1e79]
+              - generic [ref=f1e80]: Mar 2022 - Out 2024
+            - paragraph [ref=f1e81]: Compass UOL (AI/R Company) · Remoto · Projeto HUB do Lojista, Ancar Ivanhoe (~20 mil usuários)
+            - list [ref=f1e82]:
+              - listitem [ref=f1e83]:
+                - strong [ref=f1e84]: "Arquitetura e Produto:"
+                - text: Liderei a evolução arquitetural (Clean Architecture + MobX) e os lançamentos v1.0 e v2.0, conduzindo redesigns adaptativos alinhados diretamente com stakeholders.
+              - listitem [ref=f1e85]:
+                - strong [ref=f1e86]: "Ecossistema Firebase e Operação:"
+                - text: Implementei feature toggles e force update via Remote Config, sincronização via Cloud Firestore e Storage, push notifications (FCM) e observabilidade com Crashlytics, Analytics e App Distribution.
+          - article [ref=f1e87]:
+            - generic [ref=f1e88]:
+              - heading "Mobile Software Engineer | Flutter" [level=3] [ref=f1e89]
+              - generic [ref=f1e90]: Out 2021 - Fev 2022
+            - paragraph [ref=f1e91]: Compass UOL (AI/R Company) · Remoto · Projeto App Cliente White-Label, Ancar Ivanhoe (~1,5 milhão de usuários)
+            - list [ref=f1e92]:
+              - listitem [ref=f1e93]:
+                - strong [ref=f1e94]: "Arquitetura White-Label:"
+                - text: Construí base unificada em Flutter/Dart com temas dinâmicos e gerenciamento de estado customizado, entregando o MVP no Natal de 2021 (Shopping Nova América) e rollout para o Botafogo Praia Shopping (~150 mil usuários) e demais shoppings do grupo.
+              - listitem [ref=f1e95]:
+                - strong [ref=f1e96]: "Autenticação e Dados B2C:"
+                - text: Integrei Firebase Authentication (e-mail, Apple e Google Login), Cloud Firestore, Storage, FCM, Remote Config, Crashlytics e Analytics para vitrine, cupons, busca e agenda de eventos.
+          - article [ref=f1e97]:
+            - generic [ref=f1e98]:
+              - heading "Full Stack Software Engineer | Flutter e Java" [level=3] [ref=f1e99]
+              - generic [ref=f1e100]: Ago 2020 - Set 2021
+            - paragraph [ref=f1e101]: Linuxell Informática (Terceirizado) · Híbrido (Goiânia, GO) · Projeto PlanteGO, SEMAD
+            - list [ref=f1e102]:
+              - listitem [ref=f1e103]:
+                - strong [ref=f1e104]: "Entrega Ponta a Ponta (v1.0):"
+                - text: Desenvolvi o app mobile em Flutter/Dart com geolocalização, mapas open-source e registro fotográfico, integrado a APIs RESTful em Java, Spring Boot, Spring Security e PostgreSQL.
+          - article [ref=f1e105]:
+            - generic [ref=f1e106]:
+              - heading "Full Stack Software Engineer | Java, JavaScript, HTML5 e CSS3" [level=3] [ref=f1e107]
+              - generic [ref=f1e108]: Nov 2018 - Set 2021
+            - paragraph [ref=f1e109]: Governo de Goiás (SEMAD) · Híbrido (Goiânia, GO) · Sistema de Licenciamento Ambiental IPÊ
+            - list [ref=f1e110]:
+              - listitem [ref=f1e111]:
+                - strong [ref=f1e112]: "Digitalização e Impacto Operacional:"
+                - text: Evoluí componentes corporativos em Java (Spring MVC, JSF/PrimeFaces, JPA/Hibernate, PostgreSQL, Maven, Tomcat), reduzindo o tempo de análise de processos de 3 anos para 30 a 70 dias (75% concluídos em menos de 30 dias e 52% em menos de 15 dias).
+          - article [ref=f1e113]:
+            - generic [ref=f1e114]:
+              - heading "Full Stack Software Engineer | Java, JavaScript, HTML5 e CSS3" [level=3] [ref=f1e115]
+              - generic [ref=f1e116]: Nov 2018 - Mar 2020
+            - paragraph [ref=f1e117]: Memora Processos Inovadores S/A (Terceirizado) · Presencial (Goiânia, GO) · Cadastro de Barragens, SEMAD
+            - list [ref=f1e118]:
+              - listitem [ref=f1e119]:
+                - strong [ref=f1e120]: "Governança Regulatória:"
+                - text: Desenvolvi módulos em Java (Spring MVC, JSF/PrimeFaces, JPA/Hibernate, PostgreSQL, Maven, Tomcat) para registro e fiscalização estadual, abrangendo 56.135 solicitações de cadastro concluídas.
+      - generic [ref=f1e121]:
+        - heading "Formação Acadêmica" [level=2] [ref=f1e122]
+        - article [ref=f1e123]:
+          - generic [ref=f1e124]:
+            - heading "Graduação em Análise e Desenvolvimento de Sistemas" [level=3] [ref=f1e125]
+            - generic [ref=f1e126]: Fev 2014 - Jun 2017
+          - paragraph [ref=f1e127]: Faculdade SENAI Fatesg
+      - generic [ref=f1e128]:
+        - heading "Cursos e Qualificações" [level=2] [ref=f1e129]
+        - paragraph [ref=f1e130]: Clean Code · GitHub Copilot (Conceitos básicos e Acelerar o desenvolvimento de aplicativos) · Analista de Desenvolvimento de Sistemas · Programador de Sistemas de Informação
+      - generic [ref=f1e131]:
+        - heading "Informações Adicionais" [level=2] [ref=f1e132]
+        - paragraph [ref=f1e133]: Disponibilidade para início imediato.
+  - contentinfo [ref=f1e134]:
+    - generic [ref=f1e135]:
+      - text: Copyright 2026
+      - link "edusantsales" [ref=f1e136] [cursor=pointer]:
+        - /url: https://github.com/edusantsales/edusantsales
+      - text: . Todos os direitos reservados.
