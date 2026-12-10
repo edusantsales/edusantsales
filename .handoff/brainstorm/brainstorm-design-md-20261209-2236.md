@@ -1,8 +1,11 @@
-# Brainstorm — DESIGN.md (Portfólio Eduardo Sant'Ana Sales)
+# Brainstorm — DESIGN.md (Portfólio Eduardo Sant'Ana Sales) (Concept revision: "Live Build")
 
-> Data: 2026-12-09 22:36
-> Base: PRODUCT.md (v1.0, Draft)
-> Contexto inicial do usuário: experiência editorial interativa, site cinematográfico com narrativa/storytelling, motion design/graphics, 3D com three.js, dark/light automático com toggle manual, destaque imersivo de métricas, experiências e cases.
+> Data: 2026-12-10 16:03
+> Base: PRODUCT.md (v1.0, Draft) + log `brainstorm-design-md-20261209-2236.md` (Rounds 1–3)
+> Motivo: o usuário rejeitou o conceito "Friction to Delivery" (filme em 3 atos, luz de projetor âmbar) por não comunicar engenheiro de software + AI-driven / AI product.
+> Nova direção do usuário: portfólio de engenheiro de software com IA, montado ao vivo por um enxame de cursores que desenha, copia e encaixa cada bloco na frente de quem vê; com elementos do SDLC; sentimento de confiança, domínio técnico, profissionalismo e especialista.
+> Mantido do log anterior (salvo contradição abaixo): bilíngue PT-BR/EN, tema Auto/Claro/Escuro com toggle, stack estática com Three.js assíncrono, FCP < 1s, hero legível em < 5s, modo leve e reduced-motion, cases Problem → Solution → Impact, formulário de CV com fallback mailto, sem som/háptico, voz em primeira pessoa técnica, DESIGN.md em inglês com exemplos PT-BR/EN.
+> Substituído: conceito de filme, 3 atos, "cena final", acento âmbar, fragmentos 3D, serif Instrument Serif, wordmark serif (já trocado), vocabulário de cinema.
 
 ## Round 1
 
@@ -117,3 +120,108 @@ DESIGN.md em inglês, com exemplos de microcopy em PT-BR e EN.
 
 ## Confirmação
 Frontier vazio. Usuário confirmou o entendimento compartilhado ("confirmado"). Geração do DESIGN.md aguarda autorização explícita (`gerar DESIGN.md` ou `criar design`).
+
+## Round 4
+
+### Q22: Novo conceito central
+"Live Build": o portfólio é montado ao vivo, na frente do visitante, por um enxame de agentes (cursores). O site é a prova do trabalho.
+**Recommended:** Sim. Substitui o conceito de filme por completo.
+**Answer:** Sim.
+
+### Q23: Quem são os cursores
+5–6 agentes com papéis do SDLC (Planner, Designer, Builder, Tester, Reviewer, Deployer), etiquetas estilo multiplayer do Figma, cor/forma própria. O cursor real do visitante nunca é substituído.
+**Recommended:** Sim.
+**Answer:** Sim.
+
+### Q24: Verbos dos agentes
+Desenhar (contorno tracejado/wireframe) → copiar (da fonte da verdade: token ou peça do design system) → encaixar (grid 8pt, guias de alinhamento, snap) → commit (bloco sólido).
+**Recommended:** Sim.
+**Answer:** Sim.
+
+### Q25: Montagem sem atrasar o conteúdo
+Texto do hero legível no primeiro paint. Agentes montam o sistema em volta nos primeiros 3–4 s. Demais seções montam uma única vez ao chegar. Em visitas seguintes na sessão, estado final direto. Botão "Pular montagem" e "Replay". Movimento reduzido ou modo leve nascem montados.
+**Recommended:** Sim.
+**Answer:** Sim.
+
+### Q26: Interação com o enxame
+Hover/tap em agente mostra a tarefa atual. Botão "Replay" por seção. Modo "Inspecionar" (estilo devtools) mostra grid, tokens e nomes de componente.
+**Recommended:** Sim.
+**Answer:** Sim.
+
+### Q27: SDLC como espinha de navegação
+Barra de pipeline sempre visível (Plan → Design → Build → Test → Review → Deploy → Operate). Mapeamento: Hero = Plan; Experiência = Build (git log); Cases = Design + Build + Test; Métricas = Operate (observabilidade); Contato = Deploy. Review = etapa em que agentes revisam o montado.
+**Recommended:** Sim.
+**Answer:** Sim.
+
+### Q28: Sensações e anti-referências
+Sensações: confiança → domínio técnico → profissionalismo → especialista (encantamento como consequência). Enxame orquestrado e silencioso. Anti-referências mantidas (template de dev, dashboard cinza, neon/crypto, efeitos que travam o scroll, visual "IA genérico") + novas: clichês de IA (cérebros brilhantes, ✨, balões de chat, robôs), cosplay de terminal (texto verde Matrix), caos de agentes (dezenas de cursores soltos).
+**Recommended:** Sim.
+**Answer:** Sim.
+
+## Round 5
+
+### Q29: Papel do Three.js
+Pilha arquitetural isométrica em 3D no hero (UI → Domain → Data → Infra/CI), low-poly instanciado, montada pelos agentes camada por camada. Cursores em overlay SVG/DOM sobre âncoras projetadas. Fase do pipeline em hover acende a camada correspondente. 3D só no hero.
+**Recommended:** Sim.
+**Answer:** Sim.
+
+### Q30: Paleta e acento
+Prancheta de engenharia. Dark: grafite frio. Light: papel técnico branco-azulado com linhas azul-acinzentadas. Acento único vermelhão "signal" (humano/decisivo: CTA, commit, fase ativa). Agentes: etiqueta + glifo + tom frio dessaturado. Status de CI: verde (passou) e vermelho (falhou). Sem azul-roxo, neon ou verde-Matrix. Alternativa descartada: cobalto (genérico).
+**Recommended:** Sim, vermelhão.
+**Answer:** Sim.
+
+### Q31: Tipografia
+Geist (display e texto) + Geist Mono (etiquetas de agente, git log, métricas, código). Self-hosted, subset latino. Editorial técnico via escala, réguas finas, numeração de seção estilo RFC (`§ 03`) e display tight. Duas famílias para o FCP.
+**Recommended:** Sim.
+**Answer:** Sim.
+
+### Q32: Superfície e forma
+Desenho técnico: grid 8pt sutil revelável (durante montagem e Inspecionar), blocos desenhados como contorno tracejado com cantos de seleção, guias de alinhamento no acento, raios 0–8 px, réguas finas, profundidade por luminosidade e sombras discretas em camadas.
+**Recommended:** Sim.
+**Answer:** Sim.
+
+### Q33: Experiência como git log
+Cada papel é uma entrada de release (empresa, período, versão simbólica) com changelog em Conventional Commits (`feat`, `fix`, `perf`, `refactor`, `docs`) em Geist Mono. Sem hashes ou commits falsos; conteúdo fiel às conquistas reais.
+**Recommended:** Sim.
+**Answer:** Sim.
+
+### Q34: Métricas como observabilidade (Operate)
+Painéis com valor grande em mono, sparkline, selo "Antes → Depois" e chip de intervalo. Nada simula dados ao vivo: desenham uma vez e ficam estáticos, com "como foi medido".
+**Recommended:** Sim.
+**Answer:** Sim.
+
+### Q35: Cases como PR e ADR
+Overlay do case com Problema → Solução/Arquitetura → Impacto, diagrama montado ao vivo pelos agentes (nó por nó, com guias de snap), bloco "Decisões" no formato ADR (contexto, alternativas, trade-offs), etapas com tag de fase do SDLC.
+**Recommended:** Sim.
+**Answer:** Sim.
+
+### Q36: Contato como Deploy
+Formulário de CV com pipeline real de estados (validando → enviando → entregue). Sucesso: checks. Falha: etapa falha marcada, mailto como alternativa, dados preservados. Estados refletem o real, sem cenografia.
+**Recommended:** Sim.
+**Answer:** Sim.
+
+## Round 6
+
+### Q37: Níveis Full e Lite
+Full (desktop, ponteiro fino, dispositivo capaz): 6 agentes + WebGL. Lite (`pointer: coarse`, pouca memória/CPU, reduced-motion ou "Reduzir efeitos"): nasce montado, sem agentes e sem WebGL, hero com pilha isométrica SVG estática, snap-in leve em CSS. Inspecionar funciona nos dois. Tooltips de agente só no Full. "Pular montagem" persiste.
+**Recommended:** Sim.
+**Answer:** Sim.
+
+### Q38: Acessibilidade do enxame
+Agentes, pilha 3D e animação de montagem são decorativos (`aria-hidden`). Todo o conteúdo está no DOM e na árvore de acessibilidade desde o início. Nenhum agente recebe foco. Painel "Build log" (lista de texto navegável por teclado com as tarefas dos agentes) é o equivalente acessível ao tooltip.
+**Recommended:** Sim.
+**Answer:** Sim.
+
+### Q39: Wordmark
+`edusantsales` em Geist 600 minúsculo, tracking levemente apertado, seguido de pequeno quadrado vermelhão estático (ponto de commit). Nada pisca.
+**Recommended:** Sim.
+**Answer:** Sim.
+
+### Q40: Ordem da página × SDLC
+Conflito: SDLC canônico (Plan → … → Deploy → Operate) × ordem do PRODUCT.md (Hero → Impacto/Experiência → Cases → Contato). Opção A (escolhida): SDLC como ciclo (Operate realimenta Plan), pipeline em loop e página na ordem Hero (Plan) → Métricas (Operate) → Experiência (Build) → Cases (Design·Build·Test·Review) → Contato (Deploy). Destaque da fase atual, sem barra de progresso linear. Opção B (descartada): ordem canônica com métricas após o contato.
+**Recommended:** A.
+**Answer:** Sim (A).
+
+## Confirmação
+Frontier vazio. Usuário confirmou o entendimento compartilhado ("confirmado"). Geração do DESIGN.md aguarda autorização explícita (`gerar DESIGN.md` ou `criar design`).
+Pendências abertas a registrar no documento: métricas reais, conteúdo dos cases, conquistas para o changelog, e-mail, favicon/OG image, retrato opcional.
